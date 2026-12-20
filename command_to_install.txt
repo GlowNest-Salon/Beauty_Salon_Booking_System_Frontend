@@ -1,0 +1,9 @@
+##You can input command to install dependencies here
+
+npm install axios react-router-dom
+
+npm install tailwindcss @tailwindcss/vite
+
+npm install lucide-react
+
+npm install react-icons
