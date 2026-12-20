@@ -7,10 +7,11 @@ import PublicRoute from "./PublicRoute";
 import Unauthorized from "./Unauthorized";
 import SystemLayout from "../../layouts/SystemLayout";
 import BranchLayout from "../../layouts/BranchLayout";
-import TestLogin from "../../pages/TestLogin";
-import Dashboard from "../../pages/system/Dashboard";
+// import TestLogin from "../../pages/TestLogin";
+// import Dashboard from "../../pages/system/Dashboard";
 import MenuManagement from "../../features/menus/MenuManagement";
 import CreateMenu from "../../features/menus/CreateMenu";
+import Footer from "../layout/Footer";
 
 
 
@@ -20,7 +21,7 @@ const AppRoutes = () => {
 
             {/* PUBLIC ROUTES */}
             <Route element={<PublicRoute />}>
-                <Route path="/login" element={<TestLogin />} />
+                {/* <Route path="/login" element={<TestLogin />} /> */}
             </Route>
 
             {/* AUTHENTICATED ROUTES */}
@@ -28,8 +29,8 @@ const AppRoutes = () => {
 
                 {/* SYSTEM ROUTES */}
                 <Route path="/system" element={<SystemLayout />}>
-                    <Route index element={<Dashboard />} />
-                    <Route path="dashboard" element={<Dashboard />} />
+                    {/* <Route index element={<Dashboard />} />
+                    <Route path="dashboard" element={<Dashboard />} /> */}
                     
                     {/* Menu */}
                     <Route path="menu-management" element={<MenuManagement />} />
@@ -62,6 +63,7 @@ const AppRoutes = () => {
                 path="*"
                 element={<PublicRoute />}
             />
+            {/* <Route path="/footer" element={<Footer/>} /> */}
 
         </Routes>
     );
