@@ -1,13 +1,188 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
+
+    <!-- ========================================= -->
+    <!-- 1. BASIC HTML CONFIGURATION -->
+    <!-- ========================================= -->
+
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>salon_booking_front</title>
-  </head>
-  <body>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- ========================================= -->
+    <!-- 2. WEBSITE INFORMATION -->
+    <!-- ========================================= -->
+
+    <title>My Beauty Salon | Online Booking</title>
+
+    <meta
+        name="description"
+        content="My Beauty Salon - Your beauty, our passion. Book your salon appointments easily and enjoy professional beauty services."
+    />
+
+    <meta
+        name="keywords"
+        content="My Beauty Salon, Beauty Salon, Online Booking, Hair Salon, Nail Salon, Spa, Beauty Services, Cambodia"
+    />
+
+    <meta name="author" content="My Beauty Salon" />
+
+    <meta name="robots" content="index, follow" />
+
+    <!-- ========================================= -->
+    <!-- 3. WEBSITE THEME -->
+    <!-- ========================================= -->
+
+    <meta name="theme-color" content="#ffffff" />
+
+    <meta name="color-scheme" content="light" />
+
+    <!-- ========================================= -->
+    <!-- 4. WEBSITE FAVICON -->
+    <!-- ========================================= -->
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="/image/logo.png"
+    />
+
+    <link
+        rel="apple-touch-icon"
+        href="/image/logo.png"
+    />
+
+    <!-- ========================================= -->
+    <!-- 5. OPEN GRAPH / SOCIAL MEDIA -->
+    <!-- ========================================= -->
+
+    <meta property="og:type" content="website" />
+
+    <meta
+        property="og:title"
+        content="My Beauty Salon | Online Booking"
+    />
+
+    <meta
+        property="og:description"
+        content="Your beauty, our passion. Book your salon appointments online and enjoy professional beauty services."
+    />
+
+    <meta
+        property="og:image"
+        content="/image/logo.png"
+    />
+
+    <meta
+        property="og:site_name"
+        content="My Beauty Salon"
+    />
+
+    <!-- ========================================= -->
+    <!-- 6. TWITTER / X -->
+    <!-- ========================================= -->
+
+    <meta name="twitter:card" content="summary" />
+
+    <meta
+        name="twitter:title"
+        content="My Beauty Salon | Online Booking"
+    />
+
+    <meta
+        name="twitter:description"
+        content="Your beauty, our passion. Book your salon appointments online."
+    />
+
+    <meta
+        name="twitter:image"
+        content="/image/logo.png"
+    />
+
+    <!-- ========================================= -->
+    <!-- 7. GOOGLE FONT -->
+    <!-- ========================================= -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    />
+
+    <!-- ========================================= -->
+    <!-- 8. GLOBAL CSS -->
+    <!-- ========================================= -->
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            min-height: 100%;
+            font-family: "Inter", sans-serif;
+            background-color: #ffffff;
+        }
+
+        body {
+            min-height: 100vh;
+        }
+
+        #root {
+            min-height: 100vh;
+            width: 100%;
+        }
+
+        /* ========================================= */
+        /* ROUNDED LOGO WITH BLACK BORDER */
+        /* ========================================= */
+
+        .logo {
+            width: 50px;
+            height: 50px;
+
+            border-radius: 50%;
+
+            border: 2px solid #000000;
+
+            object-fit: cover;
+
+            background-color: #ffffff;
+
+            display: inline-block;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- 9. REACT APPLICATION -->
+    <!-- ========================================= -->
+
     <div id="root"></div>
+
+    <!-- React Entry Point -->
     <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+</body>
+
 </html>
