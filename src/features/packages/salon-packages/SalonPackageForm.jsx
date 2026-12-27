@@ -54,8 +54,14 @@ export default function SalonPackageForm({
     };
   }, []);
 
-  const totalDuration = selectedServices.reduce((sum, s) => sum + s.duration, 0);
-  const pricePreview = selectedServices.reduce((sum, s) => sum + s.price, 0);
+  const totalDuration = selectedServices.reduce(
+    (sum, s) => sum + Number(s.duration || 0),
+    0
+  );
+  const pricePreview = selectedServices.reduce(
+    (sum, s) => sum + Number(s.price || 0),
+    0
+  );
 
   const unselectedServices = availableServices.filter(
     (svc) => !selectedServices.some((selected) => selected.id === svc.id)

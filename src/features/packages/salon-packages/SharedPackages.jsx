@@ -37,7 +37,7 @@ export default function SharedPackages({
 
   useEffect(() => {
     let active = true;
-    getSharedPackages({ currentBranchId, search, ownerBranchId, status })
+    getSharedPackages({ search, ownerBranchId, status })
       .then((data) => {
         if (active) {
           setPackages(data);
@@ -53,7 +53,7 @@ export default function SharedPackages({
     return () => {
       active = false;
     };
-  }, [currentBranchId, search, ownerBranchId, status]);
+  }, [search, ownerBranchId, status]);
 
   const handleReset = () => {
     setSearch('');
