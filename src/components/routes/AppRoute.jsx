@@ -18,6 +18,12 @@ import ShowCustomerTiers from "../../features/customers/customerTier/show-custom
 import UpdateCustomerTiers from "../../features/customers/customerTier/update-customer-tiers";
 import DeleteCustomerTiers from "../../features/customers/customerTier/delete-customer-tiers";
 
+import ViewCustomerMemberships from "../../features/customers/customerMemberships/view-customer";
+import CreateCustomerMemberships from "../../features/customers/customerMemberships/create-customer";
+import ShowCustomerMemberships from "../../features/customers/customerMemberships/show-customer";
+import UpdateCustomerMemberships from "../../features/customers/customerMemberships/update-customer";
+import DeleteCustomerMemberships from "../../features/customers/customerMemberships/delete-customer";
+
 
 
 const AppRoutes = () => {
@@ -46,6 +52,7 @@ const AppRoutes = () => {
                 {/* BRANCH ROUTES */}
                 <Route path="/branch" element={<BranchLayout />}>
 
+                    {/* Customer Tiers */}
                     <Route element={<PermissionRoute permission="create-customer-tiers" />}>
                         <Route
                             path="customer-tiers/create"
@@ -72,6 +79,39 @@ const AppRoutes = () => {
                         <Route
                             path="customer-tiers/:id/delete"
                             element={<DeleteCustomerTiers />}
+                        />
+                    </Route>
+
+                    {/* Customer Memberships */}
+                    <Route element={<PermissionRoute permission="view-customer-memberships" />}>
+                        <Route
+                            path="customer-memberships"
+                            element={<ViewCustomerMemberships />}
+                        />
+                        <Route
+                            path="customer-memberships/:id"
+                            element={<ShowCustomerMemberships />}
+                        />
+                    </Route>
+
+                    <Route element={<PermissionRoute permission="create-customer-memberships" />}>
+                        <Route
+                            path="customer-memberships/create"
+                            element={<CreateCustomerMemberships />}
+                        />
+                    </Route>
+
+                    <Route element={<PermissionRoute permission="update-customer-memberships" />}>
+                        <Route
+                            path="customer-memberships/:id/edit"
+                            element={<UpdateCustomerMemberships />}
+                        />
+                    </Route>
+
+                    <Route element={<PermissionRoute permission="delete-customer-memberships" />}>
+                        <Route
+                            path="customer-memberships/:id/delete"
+                            element={<DeleteCustomerMemberships />}
                         />
                     </Route>
 
