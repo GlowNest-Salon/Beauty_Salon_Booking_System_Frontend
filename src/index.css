@@ -1,1 +1,40 @@
 @import "tailwindcss";
+
+@theme {
+  --color-glow-black: #1C1C1C;
+  --color-glow-cream: #F8F4EF;
+  --color-glow-surface: #FFFFFF;
+  --color-glow-soft: #F1E7DC;
+  --color-glow-gold: #D8BFA5;
+  --color-glow-beige: #C5A68A;
+  --color-glow-border: #E8E5E1;
+  --color-glow-muted: #666666;
+  --color-glow-success: #2E9D58;
+  --color-glow-warning: #E99A32;
+  --color-glow-danger: #DC4545;
+}
+
+:root {
+  --glow-black: #1C1C1C;
+  --glow-cream: #F8F4EF;
+  --glow-surface: #FFFFFF;
+  --glow-soft: #F1E7DC;
+  --glow-gold: #D8BFA5;
+  --glow-beige: #C5A68A;
+  --glow-border: #E8E5E1;
+  --glow-muted: #666666;
+  --glow-success: #2E9D58;
+  --glow-warning: #E99A32;
+  --glow-danger: #DC4545;
+}
+
+@layer base {
+  body {
+    background-color: var(--glow-cream);
+    color: var(--glow-black);
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+  }
+}
