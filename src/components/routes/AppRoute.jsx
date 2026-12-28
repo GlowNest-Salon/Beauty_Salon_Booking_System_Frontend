@@ -11,6 +11,7 @@ import BranchLayout from "../../layouts/BranchLayout";
 // import Dashboard from "../../pages/system/Dashboard";
 import MenuManagement from "../../features/menus/MenuManagement";
 import CreateMenu from "../../features/menus/CreateMenu";
+import Branches from "../../features/branches/Branches";
 
 
 
@@ -34,6 +35,9 @@ const AppRoutes = () => {
                     {/* Menu */}
                     <Route path="menu-management" element={<MenuManagement />} />
                     <Route path="create-menu" element={<CreateMenu />} />
+
+                    {/* Branches */}
+                    <Route path="branches" element={<Branches />} />
 
                 </Route>
 
