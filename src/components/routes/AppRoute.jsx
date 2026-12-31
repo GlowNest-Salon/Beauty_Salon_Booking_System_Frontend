@@ -18,8 +18,8 @@ import ShowCustomerTiers from "../../features/customers/customerTier/show-custom
 import UpdateCustomerTiers from "../../features/customers/customerTier/update-customer-tiers";
 import DeleteCustomerTiers from "../../features/customers/customerTier/delete-customer-tiers";
 
-import ViewCustomerMemberships from "../../features/customers/customerMemberships/view-customer";
-import CreateCustomerMemberships from "../../features/customers/customerMemberships/create-customer";
+import ViewCustomerMemberships from "../../features/customers/customerMemberships/view-customer-memberships";
+import CreateCustomerMemberships from "../../features/customers/customerMemberships/create-customer-memberships";
 import ShowCustomerMemberships from "../../features/customers/customerMemberships/show-customer";
 import UpdateCustomerMemberships from "../../features/customers/customerMemberships/update-customer";
 import DeleteCustomerMemberships from "../../features/customers/customerMemberships/delete-customer";
