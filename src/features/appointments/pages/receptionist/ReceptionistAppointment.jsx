@@ -1,0 +1,3 @@
+function ReceptionistAppointment(){
+    return;
+}

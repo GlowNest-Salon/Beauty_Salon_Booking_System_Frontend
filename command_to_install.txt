@@ -7,3 +7,5 @@ npm install tailwindcss @tailwindcss/vite
 npm install lucide-react
 
 npm install react-icons
+
+npm install qrcode.react
