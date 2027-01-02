@@ -7,8 +7,8 @@ import PublicRoute from "./PublicRoute";
 import Unauthorized from "./Unauthorized";
 import SystemLayout from "../../layouts/SystemLayout";
 import BranchLayout from "../../layouts/BranchLayout";
-import TestLogin from "../../pages/TestLogin";
-import Dashboard from "../../pages/system/Dashboard";
+// import TestLogin from "../../pages/TestLogin";
+// import Dashboard from "../../pages/system/Dashboard";
 import MenuManagement from "../../features/menus/MenuManagement";
 import CreateMenu from "../../features/menus/CreateMenu";
 import CustomerLayout from "../../layouts/CustomerLayout";
@@ -70,6 +70,7 @@ const AppRoutes = () => {
                 path="*"
                 element={<PublicRoute />}
             />
+            {/* <Route path="/footer" element={<Footer/>} /> */}
 
         </Routes>
     );
